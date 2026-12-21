@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Greeno: Hierarchical Waste Classification"
+abstract: >-
+  Code accompanying the Greeno paper: a four-stage hierarchical deep-learning
+  pipeline that classifies waste images by liquid content, component count,
+  recyclability and material type, together with the data-leakage
+  (near-duplicate) analysis and the end-to-end external validation.
+authors:
+  - family-names: Moustafa
+    given-names: Omar
+version: 1.0.0
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/omar-moustafa-code/waste_sorting_cascade"
+keywords:
+  - waste classification
+  - deep learning
+  - transfer learning
+  - recycling
+  - computer vision

@@ -1,0 +1,27 @@
+# Full environment for reproducing every script in this repository.
+# Equivalent to: pip install -e ".[all]"
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+statsmodels>=0.14
+matplotlib>=3.7
+seaborn>=0.12
+pillow>=10.0
+openpyxl>=3.1
+tqdm>=4.65
+
+# Dataset downloads
+huggingface_hub>=0.24
+kagglehub>=0.2
+
+# Stage training and external validation
+tensorflow>=2.15
+
+# Near-duplicate / data-leakage analysis
+torch>=2.1
+torchvision>=0.16
+imagehash>=4.3
+
+# Optional .avif support
+pillow-avif-plugin>=1.4

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Data, models and generated results (kept out of version control)
+data/*
+!data/README.md
+models/*
+!models/README.md
+results/*
+!results/README.md
+
+# Large binaries anywhere
+*.keras
+*.h5
+*.pkl
+*.zip
+*.xlsx
